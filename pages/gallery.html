@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="イラストレーターいろは班長の公式サイト / ホームページ">
+
+    <title>GALLERY | いろは班長</title>
+
+    <link rel="stylesheet" href="../css/common.css">
+    <script src="../js/ui.js" defer></script>
+</head>
+
+<body id="top" data-page="gallery">
+
+    <div class="site-shell">
+
+        <!-- ヘッダー -->
+        <div data-include="header"></div>
+
+        <div class="site-layout_ui">
+            <!-- サイドバー -->
+            <div data-include="sidebar"></div>
+
+            <!-- メインコンテンツ -->
+            <main class="main-content">
+
+                <h1 class="page-title">GALLERY</h1>
+
+                <div class="card-grid">
+
+                    <article class="card" tabindex="0" role="button">
+                        <img src="../image/リミニィ_イラストレーション.png" class="card__image" alt="">
+                        <div class="card__body">
+                            <h2 class="card__title">リミニィ イラストレーション</h2>
+                            <p>オリジナルキャラクターのリミニィ</p>
+                            <p>横長で迫力のあるイラストを描きました</p>
+                            <p>もやもやと渦巻く背景、悩むような表情のリミニィがペン先から光を放ちます</p>
+                        </div>
+                    </article>
+
+                    <article class="card" tabindex="0" role="button">
+                        <img src="../image/アルカ_着替え.png" class="card__image" alt="">
+                        <div class="card__body">
+                            <h2 class="card__title">アルカ 着替え</h2>
+                            <p>オリジナルキャラクターのアルカ</p>
+                            <p>おなかの肉の乗り方を意識して描きました</p>
+                            <p>腰回りはもう少し細くても良かった（抗えなかった）</p>
+                        </div>
+                    </article>
+
+                    <article class="card" tabindex="0" role="button">
+                        <img src="../image/アルカ_補給.png" class="card__image" alt="">
+                        <div class="card__body">
+                            <h2 class="card__title">アルカ 補給</h2>
+                            <p>オリジナルキャラクターのアルカが補給を受けるイラストです</p>
+                            <p>とても厳しい世界観に生きる子なので、補給を受けるのも一苦労です</p>
+                        </div>
+                    </article>
+
+                    <article class="card" tabindex="0" role="button">
+                        <img src="../image/きとり_おしゃ新衣装.png" class="card__image" alt="">
+                        <div class="card__body">
+                            <h2 class="card__title">きとり 美術室</h2>
+                            <p>Vtuber"ぽんぽこきとり"さんのファンアート</p>
+                            <p>日の差し込んだ美術室で隣に一緒してくれる女の子を表現しました</p>
+                        </div>
+                    </article>
+
+                </div>
+                <!-- popup -->
+                <dialog class="image-modal" id="imageModal">
+                    <button class="image-modal__close" type="button" aria-label="閉じる">
+                        &times;
+                    </button>
+
+                    <img class="image-modal__image" src="" alt="">
+                </dialog>
+
+            </main>
+
+        </div>
+
+        <!-- フッター -->
+        <div data-include="footer"></div>
+
+    </div>
+
+</body>
+
+</html>
